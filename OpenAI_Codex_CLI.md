@@ -33,7 +33,7 @@
 2. 安裝 Codex CLI
 
    ```sh
-   npm i -g @openai/codex
+   curl -fsSL https://chatgpt.com/codex/install.sh | sh
 
    codex --version
    ```
